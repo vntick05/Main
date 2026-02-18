@@ -1,0 +1,8 @@
+services
+  detector-web
+    build .
+    image person-fmv-weblatest
+    ports
+      - 85018501
+    volumes
+      - .app
